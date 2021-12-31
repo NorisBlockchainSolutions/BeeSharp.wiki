@@ -28,4 +28,4 @@ var newPublicKey = publicKeyFactory.Create(privateKey.GetPublicKey().GetBase58En
 Console.WriteLine("PublicKey: " + newPublicKey.GetBase58Encoded());
 ```
 
-Continue to the next part: [Broadcasting To Blockchain](Broadcasting-To-Blockchain)
+Continue to the next part: [Broadcasting To Blockchain](./Broadcasting-To-Blockchain)
