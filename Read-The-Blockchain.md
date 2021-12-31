@@ -1,5 +1,3 @@
-# Read the blockchain
-
 Now that we created our ICondenserAdapter instance, we can start interacting with the blockchain!
 
 ## Reading a Block from Hive
