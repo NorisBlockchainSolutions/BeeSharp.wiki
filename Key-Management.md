@@ -1,5 +1,3 @@
-# Key Management
-
 BeeSharp contains different abstractions to make key management as easy as possible.
 
 In this tutorial, we will create a new keypair and test some features one can do with them.
