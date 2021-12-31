@@ -56,4 +56,10 @@ private ICondenserAdapter GetCondenserAdapter()
 }
 ```
 
-For the next part, see [Read the blockchain](./Read-The-Blockchain)
+For the next part of the Getting started series, see [Read the blockchain](./Read-The-Blockchain)
+
+# For developers
+There is more information on developing BeeSharp:
+* [Components Overview](./Components-Overview) for additional information about BeeSharp components and internal structure
+* [Debugging BeeSharp](./Debugging-BeeSharp) for additional debug information from BeeSharp
+* [Extending BeeSharp](./Extending-BeeSharp) for creating your own BeeSharp extensions
