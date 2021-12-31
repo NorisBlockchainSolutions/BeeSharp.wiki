@@ -50,4 +50,4 @@ Console.WriteLine("Body start: " + introductionPost.First().Body[0..100]);
 
 As you can see, interacting with hive is pretty strait forward (since BeeSharp is statically typed and models all content, your IDE should be able to help you a lot here when writing your own code).
 
-Continue to the next episode [Key Management](GetStarted/KeyManagement)
+Continue to the next episode [Key Management](./Key-Management)
