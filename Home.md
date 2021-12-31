@@ -56,4 +56,4 @@ private ICondenserAdapter GetCondenserAdapter()
 }
 ```
 
-For the next part, see [Read the blockchain](./GetStarted/Read-The-Blockchain)
+For the next part, see [Read the blockchain](../Read-The-Blockchain)
